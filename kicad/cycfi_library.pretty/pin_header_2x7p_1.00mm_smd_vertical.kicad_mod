@@ -1,7 +1,7 @@
 (footprint "pin_header_2x7p_1.00mm_smd_vertical" (version 20211014) (generator pcbnew)
   (layer "F.Cu")
   (tedit 622FD2BE)
-  (descr "surface-mounted straight pin header, 2x7, 1.00mm pitch, double rows")
+  (descr "surface-mounted straight pin header, 2x7, 1.00mm pitch, double rows, 8.8mm overall (XYFWCN PH1.0 double plastic), mates with pin_socket_2x7p_1.00mm_smd_vertical")
   (tags "Surface mounted pin header SMD 2x7 1.00mm double row")
   (property "Sheetfile" "nu_multi6_mounting_board.kicad_sch")
   (property "Sheetname" "")
@@ -90,7 +90,7 @@
   (pad "12" smd rect (at 1.65 2) (size 2 0.5) (layers "F.Cu" "F.Paste" "F.Mask") (tstamp 2165c9a4-eb84-4cb6-a870-2fdc39d2511b))
   (pad "13" smd rect (at -1.65 3) (size 2 0.5) (layers "F.Cu" "F.Paste" "F.Mask") (tstamp e87738fc-e372-4c48-9de9-398fd8b4874c))
   (pad "14" smd rect (at 1.65 3) (size 2 0.5) (layers "F.Cu" "F.Paste" "F.Mask") (tstamp a7f2e97b-29f3-44fd-bf8a-97a3c1528b61))
-  (model "${KISYS3DMOD}/Pin_Headers.3dshapes/Pin_Header_Straight_2x07_Pitch1.00mm_SMD.wrl"
+  (model "${CYCFI_COMMON2}/step_files/2x7p_1mm_male_hdr.step"
     (offset (xyz 0 0 0))
     (scale (xyz 1 1 1))
     (rotate (xyz 0 0 0))
